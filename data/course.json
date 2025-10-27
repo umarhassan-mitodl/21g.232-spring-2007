@@ -1,0 +1,44 @@
+{
+  "term": "Spring",
+  "year": "2007",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Language",
+      "English as a Second Language"
+    ]
+  ],
+  "legacy_uid": "229985d8-d14a-4271-f478-22de433277d5",
+  "instructors": {
+    "content": [
+      "a809794f-2f67-db3a-972b-c868d30f34b2"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "5e381294-4bab-b5f6-270a-a0bdac09e2ec",
+    "website": "21g-232-advanced-speaking-and-critical-listening-skills-els-spring-2007"
+  },
+  "course_title": "Advanced Speaking and Critical Listening Skills (ELS)",
+  "course_description": "This course is for advanced students who wish to build confidence and skills in spoken English. It focuses on the appropriate oral presentation of material in a variety of professional contexts: group discussions, classroom explanations and interactions, and theses/research proposals. It is valuable for those who intend to teach or lecture in English and includes language laboratory assignments. The goal of the workshop is to develop effective speaking and listening skills for academic and professional contexts.\n",
+  "department_numbers": [
+    "21G"
+  ],
+  "extra_course_numbers": "21G.233",
+  "primary_course_number": "21G.232",
+  "course_image_thumbnail": {
+    "content": "801d87a7-fa0b-1997-3a93-12d18dba6617",
+    "website": "21g-232-advanced-speaking-and-critical-listening-skills-els-spring-2007"
+  },
+  "learning_resource_types": [
+    "Activity Assignments",
+    "Written Assignments"
+  ],
+  "site_uid": "c87f1197-4f91-4fbc-97a2-a064c093f731",
+  "site_short_id": "21g.232-spring-2007",
+  "site_url_path": "courses/21g-232-advanced-speaking-and-critical-listening-skills-els-spring-2007",
+  "title": "Course Metadata"
+}
